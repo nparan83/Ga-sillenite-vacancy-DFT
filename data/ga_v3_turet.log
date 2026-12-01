@@ -1,0 +1,41 @@
+== Tablo 1: O yorungeleri (Bi25GaO40_S.xsf, a = 10.3625 A) ==
+diag O#26 x = 0.1060 | d(Ga) 1.903 d(Bi_tet) 7.071 | en yakin katyonlar: Ga 1.903, Bi 2.591, Bi 2.591, Bi 2.591
+diag O#58 x = 0.3145 | d(Ga) 5.645 d(Bi_tet) 3.329 | en yakin katyonlar: Bi 2.266, Bi 2.266, Bi 2.266, Bi 3.329
+diag O#63 x = 0.6131 | d(Ga) 6.944 d(Bi_tet) 2.030 | en yakin katyonlar: Bi 2.030, Bi 2.654, Bi 2.654, Bi 2.654
+diag O#55 x = 0.8061 | d(Ga) 3.481 d(Bi_tet) 5.493 | en yakin katyonlar: Bi 2.254, Bi 2.254, Bi 2.254, Ga 3.481
+C O#30 (0.0117, 0.2484, 0.3657) | Bi 2.120, Bi 2.225, Bi 2.599, Bi 3.142
+C' O#42 (0.1301, 0.4903, 0.7556) | Bi 2.095, Bi 2.301, Bi 2.618, Bi 3.212
+== bos orgu sitesi (optimal esleme, Bi25GaO40_S.xsf sitelerine) ==
+Bi25GaO39_B    bos S#63 (0.6131 0.6131 0.6131) [4e, x=0.6131] | en cok kayan O: kendi sitesine (S#58) 0.170 A, bos siteye 5.529 A
+Bi25GaO39_A    bos S#26 (0.1060 0.1060 0.1060) [4e, x=0.1060] | en cok kayan O: kendi sitesine (S#55) 0.747 A, bos siteye 4.637 A
+Bi25GaO39_C    bos S#57 (0.8061 0.1939 0.1939) [4e, x=0.8061] | en cok kayan O: kendi sitesine (S#30) 1.053 A, bos siteye 1.827 A
+Bi24Ga2O39_2A  bos S#26 (0.1060 0.1060 0.1060) [4e, x=0.1060] | en cok kayan O: kendi sitesine (S#55) 0.733 A, bos siteye 4.650 A
+Bi24Ga2O39_2B  bos S#63 (0.6131 0.6131 0.6131) [4e, x=0.6131] | en cok kayan O: kendi sitesine (S#58) 0.577 A, bos siteye 4.782 A
+Bi24Ga2O39_2C  bos S#57 (0.8061 0.1939 0.1939) [4e, x=0.8061] | en cok kayan O: kendi sitesine (S#30) 0.922 A, bos siteye 1.988 A
+d(S#30 12j C sitesi, S#57) = 2.833 A
+== mu_O ==
+eski O-fakir (Bi + Ga metal, Eq. 2 v2): dmu_O = -1.897 eV
+Bi/Bi2O3 dengesi: dmu_O = dH_f(Bi2O3)/3 = -5.811/3 = -1.937 eV
+Ga/Ga2O3 dengesi: dmu_O = dH_f(Ga2O3)/3 = -9.024/3 = -3.008 eV (daha dusuk -> Bi metali once cokelir)
+kontrol: (Bi=0, Ga=0, dmu_O = -1.897) Bi2O3 kosulu 3*dmu_O = -5.691 > dH_f(Bi2O3) -5.811 -> silenit PBE konveks zarfinin ustunde; kararlilik bolgesi yok
+== dmu_O(T, pO2 = 0.21 bar) (JANAF O2, dogrusal ara degerleme; O2 ZPE ihmal) ==
+700 C (L&R tavlama): -1.131 eV
+770 C (Skapin): -1.224 eV
+830 C (kart 42-0180 sondurme): -1.305 eV
+== E_form (eV): ham O-zengin | +O2 duzeltmesi (0.68/O) | O-fakir (Bi/Bi2O3, -1.937) | sentez -1.13..-1.30 ham / duzeltmeli ==
+B  dE +0.000 | rich -0.035 | rich+corr +0.645 | poor -1.972 | sentez ham -1.34..-1.17 | duzeltmeli -0.66..-0.49
+A  dE +0.744 | rich +0.709 | rich+corr +1.389 | poor -1.228 | sentez ham -0.60..-0.42 | duzeltmeli +0.08..+0.26
+C  dE +0.829 | rich +0.794 | rich+corr +1.474 | poor -1.143 | sentez ham -0.51..-0.34 | duzeltmeli +0.17..+0.34
+D1 dE +0.848 | rich +0.813 | rich+corr +1.493 | poor -1.124 | sentez ham -0.49..-0.32 | duzeltmeli +0.19..+0.36
+D2 dE +1.134 | rich +1.099 | rich+corr +1.779 | poor -0.838 | sentez ham -0.21..-0.03 | duzeltmeli +0.47..+0.65
+hull: Bi25GaO39 +1.241 (O2 icermez) | Bi25GaO40 +1.276 ham, O2 duzeltmesiyle +0.596 eV/hucre
+== aritmetik ==
+PBE B 2.210: deneyin altinda 0.47..0.78 eV
+HSE S 2.040: deneyin altinda 0.64..0.95 eV
+HSE B 3.201: deneyin ustunde 0.21 eV (2.99) / 0.25 (2.95)
+Bi_tet kayma sapmasi (yuvarlanmis 0.312): -1.73 %
+Bi_tet kayma sapmasi (0.317 x olcek): -1.89 %
+Ga-O ort 1.905 x olcek = 1.872 -> -0.37 %
+PBE kafes hatasi (BM3 a0): Si 10.2787/10.105 -> +1.72 % | Ga 10.3583/10.183 -> +1.72 %
+2A/2B/2C basinc farki 0.043 GPa -> da = a dP/(3 B0) = 0.0033 A (a 10.3567, B0 45.6)
+kBT(700 C) = 83.9 meV

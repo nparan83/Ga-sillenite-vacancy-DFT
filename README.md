@@ -15,7 +15,7 @@ Author: Nejdet Paran, Department of Physics, Faculty of Science, Erciyes Univers
 | `calc/<stage>.tar.gz` | Quantum ESPRESSO inputs, outputs and `data-file-schema.xml` of every calculation, one archive per stage (see below). Archives larger than 9 MB are split, e.g. `cat 04_eos.tar.gz.part_* > 04_eos.tar.gz` (same for `03_site` and `03_site_f5`). Wavefunctions, charge densities and pseudopotential files are not included. |
 | `data/` | Derived data files read by the figure script, the summary logs written by the analysis scripts (`*_oku.log`), the table file `ga_tablolar.txt`, and the relaxed structures (`*.xsf`, Cartesian Å). |
 | `scripts/` | Analysis scripts that generate the inputs (`uret`) and read the outputs (`oku`) of each stage on the cluster; `scripts_md5.txt` lists their MD5 sums. `ga_paket.sh` builds the `calc/` archives. `scripts/jobs/` holds the SLURM job scripts (TRUBA, 56 cores per job). |
-| `figures/SilenitB_figures.ipynb` | Produces Figs. 1–6 from `data/`, one notebook cell per figure (cell 0 = setup; cell 3b = Fig. 3, cell 3 = three-site variant). Runs in Google Colab or locally. |
+| `figures/SilenitB_figures.ipynb` | Produces Figs. 1–6 (numbering of manuscript v3) from `data/`, one notebook cell per figure (cell 0 = setup; cell 3b = Fig. 3, cell 3 = three-site variant). Runs in Google Colab or locally. |
 | `MANIFEST.md5` | MD5 sums of all files; check with `md5sum -c MANIFEST.md5`. |
 
 ### Calculation stages (`calc/`)
@@ -35,19 +35,20 @@ Author: Nejdet Paran, Department of Physics, Faculty of Science, Erciyes Univers
 
 | item | data | produced by |
 |---|---|---|
-| Table 1 (oxygen sites) | `data/Bi25GaO40_S.xsf` | `scripts/ga_f5.py` (`siniflar`) |
-| Sec. 3.2 (D1, D2, C′) | `calc/03_site_f5`, `data/ga_f5_oku.log`, `data/ga_f5b_tani.log`, `data/ga_f5b_oku.log` | `scripts/ga_f5.py oku`, `scripts/ga_f5b.py tani`/`oku` |
-| Table 2 (neutron model) | `calc/03_site` (`gaB_rel`), `data/ga_f2_oku.log` | `scripts/ga_f2.py oku` |
-| Table 3 (site and formation energies) | `data/ga_tablolar.txt` (T1), `data/ga_ref_oku.log`, `data/ga_f5_oku.log` (D1, D2: E_form = E_form(B) + ΔE) | `scripts/ga_tablo.py`, `scripts/ga_ref.py oku`, `scripts/ga_f5.py oku` |
+| Table 1 (oxygen sites) | `data/Bi25GaO40_S.xsf`, `data/ga_v3_turet.log` | `scripts/ga_f5.py` (`siniflar`), `scripts/ga_v3_turet.py` |
+| Vacancy sites, C/2C split (Results) | `data/*.xsf`, `data/ga_v3_turet.log` | `scripts/ga_v3_turet.py` (optimal assignment) |
+| D1, D2, C′ (Results) | `calc/03_site_f5`, `data/ga_f5_oku.log`, `data/ga_f5b_tani.log`, `data/ga_f5b_oku.log` | `scripts/ga_f5.py oku`, `scripts/ga_f5b.py tani`/`oku` |
+| Table 2 (neutron model) | `calc/03_site` (`gaB_rel`), `data/ga_f2_oku.log`, `data/ga_v3_turet.log` (deviations) | `scripts/ga_f2.py oku`, `scripts/ga_v3_turet.py` |
+| Table 3 (site and formation energies) | `data/ga_tablolar.txt` (T1, T2), `data/ga_ref_oku.log`, `data/ga_f5_oku.log`, `data/ga_v3_turet.log` (Bi/Bi₂O₃ limit, O₂ correction, synthesis Δμ_O) | `scripts/ga_tablo.py`, `scripts/ga_ref.py oku`, `scripts/ga_f5.py oku`, `scripts/ga_v3_turet.py` |
 | Table 4 (Bi₂₄Ga₂O₃₉) | `data/ga_f2c_oku.log`, `data/ga_tablolar.txt` (T3), `data/ga_f5c_oku.log`, `data/ga_f5c_ga.log` | `scripts/ga_f2c.py oku`, `scripts/ga_f5c.py oku`, `scripts/ga_f5c_ga.py` |
 | Table 5 (gaps) | `data/ga_elek_oku.log`, `data/ga_hse_oku.log`, `data/ga_tablolar.txt` (T4) | `scripts/ga_elek.py oku`, `scripts/ga_hse.py oku` |
-| Table 6 (equations of state) | `data/eos_*.dat`, `data/ga_f4c_oku.log`, `data/ga_f2cb_oku.log`, `data/ga_f4si_oku.log` | `scripts/ga_f4*.py`, `scripts/ga_f2cb.py`, `scripts/ga_f4si.py` |
-| Δa (Sec. 3.3, Fig. 6) | `data/ga_f2cb_oku.log`, `data/eos_ga2A.dat` | `scripts/ga_f2cb.py oku` |
+| Table 6 (equations of state) | `data/eos_*.dat`, `data/ga_f4_ozet.log`, `data/ga_f4c_oku.log`, `data/ga_f2cb_oku.log`, `data/ga_f4si_oku.log` | `scripts/ga_f4*.py`, `scripts/ga_f2cb.py`, `scripts/ga_f4si.py` |
+| Δa (Fig. 4) | `data/ga_f2cb_oku.log`, `data/eos_ga2A.dat` | `scripts/ga_f2cb.py oku` |
 | Fig. 1 | `data/*.xsf` | `figures/SilenitB_figures.ipynb` |
-| Figs. 2, 3 | `data/ga_tablolar.txt`, `data/ga_f5_oku.log`, `data/ga_f5c_oku.log` (Fig. 2) | idem |
-| Fig. 4 | `data/eos_ozet.dat`, `eos_gaS.dat`, `eos_si.dat`, `eos_ga2A.dat` | idem |
+| Figs. 2, 3 | `data/ga_tablolar.txt`, `data/ga_f5_oku.log`, `data/ga_f5c_oku.log` (Fig. 2); NIST-JANAF O₂ values in the cell (Fig. 3) | idem |
+| Fig. 4 (lattice parameters) | `data/ga_f2cb_oku.log` (Δa); measured lattice parameters from the literature (in the cell, with sources) | idem |
 | Fig. 5 | `data/pdos_gaS.dat`, `pdos_gaB.dat`, `data/ga_tablolar.txt` | idem |
-| Fig. 6 | `data/ga_f2cb_oku.log` (Δa); measured lattice parameters from the literature (in the script, with sources) | idem |
+| Fig. 6 (equations of state) | `data/eos_ozet.dat`, `eos_gaS.dat`, `eos_si.dat`, `eos_ga2A.dat` | idem |
 
 Reproduce the figures locally:
 

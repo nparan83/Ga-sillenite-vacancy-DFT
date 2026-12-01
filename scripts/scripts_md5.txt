@@ -19,3 +19,4 @@ b613ae8bc2e4b8938ca1a59d19e39ade  ga_ref.py
 9dee52ca486ca690a991fc0d08663f5e  ga_sekil_veri.py
 9b00f002fe24a58b72ed7c3588269905  ga_tablo.py
 370ea433e1e72db553bdba2263e54a70  ga_paket.sh
+7109b4fb83a801f95f95c1b74f300a39  ga_v3_turet.py
