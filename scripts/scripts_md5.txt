@@ -20,3 +20,5 @@ b613ae8bc2e4b8938ca1a59d19e39ade  ga_ref.py
 9b00f002fe24a58b72ed7c3588269905  ga_tablo.py
 370ea433e1e72db553bdba2263e54a70  ga_paket.sh
 7109b4fb83a801f95f95c1b74f300a39  ga_v3_turet.py
+e229cc9cf99702a3ac898ca0a0b3a3aa  ga_b3.py
+4a703226e8cc4400f480087288f3ce85  ga_b1.py
