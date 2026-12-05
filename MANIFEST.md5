@@ -52,6 +52,7 @@ b5b3e4ed72d214feeea98d5122622d94  ./data/ga_hse_oku.log
 7103be42b12d5e369d51ee5869994975  ./data/pdos_gaS.dat
 2484f3222e2a1096649a069688ade39e  ./figures/SilenitB_figures.ipynb
 4a703226e8cc4400f480087288f3ce85  ./scripts/ga_b1.py
+c3eb1e8347249310f8063a9620acffd4  ./scripts/ga_b2.py
 e229cc9cf99702a3ac898ca0a0b3a3aa  ./scripts/ga_b3.py
 e52fcc1444d6372c40ce2cef9eb323bd  ./scripts/ga_b5.py
 4a60267748d9c4c6be90f323ddc2028b  ./scripts/ga_elek.py
@@ -84,4 +85,4 @@ d9f87fc7777276e83b8a73286895c679  ./scripts/jobs/job_eos.sh
 55eac724667710ddfd88f733cf5bc907  ./scripts/jobs/job_ref.sh
 3f2123ca2f5eed35dfad11b497922a2c  ./scripts/jobs/job_site.sh
 224c4f47523adb4b485a0ca6b65ea014  ./scripts/jobs/job_yak.sh
-c34c9f31c2408eefb10e694095640120  ./scripts/scripts_md5.txt
+6c7e6b4a5262e4d690f4ef903eca36c0  ./scripts/scripts_md5.txt
