@@ -1,0 +1,10 @@
+== C | referans gaB_rel; eski gaC_rel (Fe gecmisli): dE +0.8286 eV
+b3_C_s1: JD 1 bfgs 1 adim 123 F 0.00056 P +0.43 kbar | dE +0.8282 eV | bolunmus | bos site #57 D1 (d 1.82 A) | ikinci #30 C (d 1.06 A) | 13h33m
+b3_C_s2: JD 1 bfgs 1 adim 122 F 0.00046 P +0.39 kbar | dE +0.8289 eV | bolunmus | bos site #57 D1 (d 1.82 A) | ikinci #30 C (d 1.06 A) | 13h34m
+== 2C | referans ga2A_rel; eski ga2C_rel (Fe gecmisli): dE +0.0106 eV
+b3_2C_s1: JD 1 bfgs 1 adim 146 F 0.00049 P -7.62 kbar | dE +0.0107 eV | bolunmus | bos site #57 D1 (d 1.99 A) | ikinci #30 C (d 0.92 A) | 15h53m
+b3_2C_s2: JD 1 bfgs 1 adim 142 F 0.00057 P -7.59 kbar | dE +0.0105 eV | bolunmus | bos site #57 D1 (d 1.98 A) | ikinci #30 C (d 0.93 A) | 15h28m
+K10 C: |s1 - s2| = 0.7 meV -> tek minimum
+K10 2C: |s1 - s2| = 0.3 meV -> tek minimum
+K8 D25 = +0.828 eV -> B taban durum
+K9 D24 = +0.010 eV -> tetrahedral tercih yok ifadesi ayni

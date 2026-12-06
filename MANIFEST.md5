@@ -2,7 +2,7 @@
 4a281bf04832dd96b31c227c70dc678f  ./.zenodo.json
 fd8b7a94b14d75169e65f845ff936b7d  ./CITATION.cff
 13573dd681f69656540c0650149266a4  ./LICENSE
-0f53cf727e045df592400e53935595e2  ./README.md
+202fbcafb700dcf9e5f594ee307d9655  ./README.md
 581ddcecbc2435349af9a53933ddbdef  ./calc/01_yakinsama.tar.gz
 391d9808c50c912763642c409003d1c1  ./calc/02_O40.tar.gz
 980e0cf6246a228903aa9e628b14c014  ./calc/03_site.tar.gz.part_00
@@ -14,6 +14,7 @@ b1cff7a8333905ef8d3cf50a2c91f581  ./calc/03_site.tar.gz.part_01
 b2e7e3ef2e29ea4612be23f25d68f7b9  ./calc/05_elek.tar.gz
 11c72d9b333b32f65cadbbef433699cd  ./calc/06_ref.tar.gz
 a89a6bfa6d0990db92976ab080897d10  ./calc/07_hse.tar.gz
+c1452e3197b4781e2f42db9599387cf0  ./calc/09_review_B2_B3_B5.tar.gz
 238417f85cdda95700869c17d5194573  ./data/Bi12SiO20_s1.000.xsf
 0e91f6ff2049575812df97ff1f51a84e  ./data/Bi24Ga2O39_2A.xsf
 2b7427eefe5612a9a3d1406170481eb1  ./data/Bi24Ga2O39_2B.xsf
@@ -27,6 +28,9 @@ e9f27b6f08fcaf293ad2ccff7ffd0352  ./data/eos_gaB.dat
 d70535f59611d14b2230266f97b44888  ./data/eos_gaS.dat
 c3cf77253ffbaa5058250c622eff46ec  ./data/eos_ozet.dat
 828fc367eafa67ab12e3a60bea568e43  ./data/eos_si.dat
+8092facc963f562ebeff6ecf6dde7c7a  ./data/ga_b2_oku.log
+09e24c1d0db96a3a58cdd9e67b6aee85  ./data/ga_b3_oku.log
+b51c5e065b78b35444d19238621b1672  ./data/ga_b5_oku.log
 88c3df70ea6acd5164de7ff3b5feac18  ./data/ga_elek_oku.log
 05df3c419811f5b3a1caab28f35a1a90  ./data/ga_f1_oku.log
 2653d44f6332796aac11d49661a5bfe9  ./data/ga_f2_oku.log

@@ -44,6 +44,9 @@ Author: Nejdet Paran, Department of Physics, Faculty of Science, Erciyes Univers
 | Table 5 (gaps) | `data/ga_elek_oku.log`, `data/ga_hse_oku.log`, `data/ga_tablolar.txt` (T4) | `scripts/ga_elek.py oku`, `scripts/ga_hse.py oku` |
 | Table 6 (equations of state) | `data/eos_*.dat`, `data/ga_f4_ozet.log`, `data/ga_f4c_oku.log`, `data/ga_f2cb_oku.log`, `data/ga_f4si_oku.log` | `scripts/ga_f4*.py`, `scripts/ga_f2cb.py`, `scripts/ga_f4si.py` |
 | Δa (Fig. 4) | `data/ga_f2cb_oku.log`, `data/eos_ga2A.dat` | `scripts/ga_f2cb.py oku` |
+| Unbiased O(1) starts (B3) | `calc/09_review_B2_B3_B5.tar.gz` (`03_site/b3_*`), `data/ga_b3_oku.log` | `scripts/ga_b3.py uret`/`oku` |
+| Bi₂₄Ga₂O₃₉ at its own volume (B2) | idem (`03_site/b2_*`), `data/ga_b2_oku.log` | `scripts/ga_b2.py uret`/`oku` |
+| Löwdin charges and bond valences (B5) | idem (`05_elek/b5_*_paw`), `05_elek/ga{S,B}_paw` in `calc/05_elek.tar.gz`, `data/ga_b5_oku.log` | `scripts/ga_b5.py uret`/`oku` |
 | Fig. 1 | `data/*.xsf` | `figures/SilenitB_figures.ipynb` |
 | Figs. 2, 3 | `data/ga_tablolar.txt`, `data/ga_f5_oku.log`, `data/ga_f5c_oku.log` (Fig. 2); NIST-JANAF O₂ values in the cell (Fig. 3) | idem |
 | Fig. 4 (lattice parameters) | `data/ga_f2cb_oku.log` (Δa); measured lattice parameters from the literature (in the cell, with sources) | idem |

@@ -1,0 +1,5 @@
+b2_2A: JD 1 bfgs 1 adim 29 P -3.20 kbar | E -4770.51808922 Ry | E(kendi hacim) - E(Fe hacmi) -15.5 meV | yamuk tahmini -38.8 meV | 1h18m
+b2_2C: JD 1 bfgs 1 adim 34 P -3.93 kbar | E -4770.51740609 Ry | E(kendi hacim) - E(Fe hacmi) -16.7 meV | yamuk tahmini -39.7 meV | 3h29m
+b2_2D2: JD 1 bfgs 1 adim 38 P -5.81 kbar | E -4770.50555599 Ry | E(kendi hacim) - E(Fe hacmi) -28.8 meV | yamuk tahmini -52.4 meV | 3h54m
+K15 maks |dogrudan - tahmin| = 23.6 meV -> TUTARSIZ -> incele
+K16 dE(2C - 2A) = +0.0093 eV (Fe hacminde +0.0105) | dE(2D2 - 2A) = +0.1705 eV (Fe hacminde +0.1838) -> tetrahedral tercih yok (ifade kalir)
