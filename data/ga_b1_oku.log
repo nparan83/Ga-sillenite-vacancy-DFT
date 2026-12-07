@@ -1,0 +1,8 @@
+vc: JD 1 bfgs 1 adim 19 P -0.33 kbar | a,b,c 8.0389 8.4856 6.0101 (CIF +1.42/+2.33/+2.05 %) | 1h0m
+Ga-O < 2.3 A: [(1.819, 1.864, 1.893, 1.893), (1.958, 1.958, 2.04, 2.04, 2.05, 2.05)]
+R1': gecti
+scf 80/320: E -2170.03936463 Ry (P -6.64 kbar) | -1085.01968231 Ry/f.u.
+K11 dH_bin(Bi2Ga4O9 <- Bi2O3 + 2 Ga2O3) = -0.192 eV/f.u. (-12.8 meV/atom) -> ikililere gore kararli
+K12 hull Bi25GaO39: vs Bi2O3+Ga2O3 +1.241 eV (+0.0191 eV/atom) | vs Bi2O3+Bi2Ga4O9 +1.289 eV (+0.0198 eV/atom) -> metne: +0.0191 eV/atom
+    Bi25GaO40 vs 12.25 Bi2O3 + 0.25 Bi2Ga4O9 + 1/2 O2 (ham): +1.324 eV (+0.0201 eV/atom)
+K13 dEd'(Bi24Ga2O39 -> 46/49 Bi25GaO39 + 13/49 Bi2Ga4O9) = +0.131 eV/f.u. (+2.01 meV/atom) -> belirsiz (ifade kalir)
