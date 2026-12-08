@@ -2,7 +2,7 @@
 4a281bf04832dd96b31c227c70dc678f  ./.zenodo.json
 fd8b7a94b14d75169e65f845ff936b7d  ./CITATION.cff
 13573dd681f69656540c0650149266a4  ./LICENSE
-202fbcafb700dcf9e5f594ee307d9655  ./README.md
+3261daebfb0451c5d15522340e281377  ./README.md
 581ddcecbc2435349af9a53933ddbdef  ./calc/01_yakinsama.tar.gz
 391d9808c50c912763642c409003d1c1  ./calc/02_O40.tar.gz
 980e0cf6246a228903aa9e628b14c014  ./calc/03_site.tar.gz.part_00
@@ -15,6 +15,8 @@ b2e7e3ef2e29ea4612be23f25d68f7b9  ./calc/05_elek.tar.gz
 11c72d9b333b32f65cadbbef433699cd  ./calc/06_ref.tar.gz
 a89a6bfa6d0990db92976ab080897d10  ./calc/07_hse.tar.gz
 c1452e3197b4781e2f42db9599387cf0  ./calc/09_review_B2_B3_B5.tar.gz
+bd273a0be1f2dd0becf56991f06db656  ./calc/10_review_B1_B4_B6/b1.tar.gz
+f86c06c4f410aa33f17c893a6795e311  ./calc/10_review_B1_B4_B6/b4_b6.tar.gz
 238417f85cdda95700869c17d5194573  ./data/Bi12SiO20_s1.000.xsf
 0e91f6ff2049575812df97ff1f51a84e  ./data/Bi24Ga2O39_2A.xsf
 2b7427eefe5612a9a3d1406170481eb1  ./data/Bi24Ga2O39_2B.xsf
