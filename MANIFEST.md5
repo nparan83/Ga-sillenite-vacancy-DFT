@@ -2,7 +2,7 @@
 4a281bf04832dd96b31c227c70dc678f  ./.zenodo.json
 fd8b7a94b14d75169e65f845ff936b7d  ./CITATION.cff
 13573dd681f69656540c0650149266a4  ./LICENSE
-3261daebfb0451c5d15522340e281377  ./README.md
+73c6ecd822b38232b92f60543e63f766  ./README.md
 581ddcecbc2435349af9a53933ddbdef  ./calc/01_yakinsama.tar.gz
 391d9808c50c912763642c409003d1c1  ./calc/02_O40.tar.gz
 980e0cf6246a228903aa9e628b14c014  ./calc/03_site.tar.gz.part_00
@@ -35,6 +35,7 @@ e8b68081800ea8450926152616a22bda  ./data/ga_b1_oku.log
 09e24c1d0db96a3a58cdd9e67b6aee85  ./data/ga_b3_oku.log
 f3d51dda014b06265de708ca053f88ab  ./data/ga_b4_oku.log
 b51c5e065b78b35444d19238621b1672  ./data/ga_b5_oku.log
+af1f17f967751a476dd1095ee2e97367  ./data/ga_b5_oku_R0.log
 6618cc24629d8ff14c3f57024a6f0393  ./data/ga_b6_oku.log
 88c3df70ea6acd5164de7ff3b5feac18  ./data/ga_elek_oku.log
 05df3c419811f5b3a1caab28f35a1a90  ./data/ga_f1_oku.log
@@ -64,7 +65,7 @@ b5b3e4ed72d214feeea98d5122622d94  ./data/ga_hse_oku.log
 c3eb1e8347249310f8063a9620acffd4  ./scripts/ga_b2.py
 e229cc9cf99702a3ac898ca0a0b3a3aa  ./scripts/ga_b3.py
 0eabdf9077308584c424b9996ac4c6e4  ./scripts/ga_b4.py
-e52fcc1444d6372c40ce2cef9eb323bd  ./scripts/ga_b5.py
+c2018babc5313b582890c88139df82eb  ./scripts/ga_b5.py
 77170f521c0195af42c4da44e52af897  ./scripts/ga_b6.py
 4a60267748d9c4c6be90f323ddc2028b  ./scripts/ga_elek.py
 59b86ec5357f36def85d926dccfd7e52  ./scripts/ga_f1.py
@@ -96,4 +97,4 @@ d9f87fc7777276e83b8a73286895c679  ./scripts/jobs/job_eos.sh
 55eac724667710ddfd88f733cf5bc907  ./scripts/jobs/job_ref.sh
 3f2123ca2f5eed35dfad11b497922a2c  ./scripts/jobs/job_site.sh
 224c4f47523adb4b485a0ca6b65ea014  ./scripts/jobs/job_yak.sh
-4f5293c23c76e5361d3c20b6ce2748b4  ./scripts/scripts_md5.txt
+8a03a359439f31f19e48875a3027b66b  ./scripts/scripts_md5.txt

@@ -1,0 +1,27 @@
+S (Bi25GaO40): Bi_tet q 13.216 s 1.380 p 1.849 BVS 4.84 | Ga q 12.232 BVS 2.54 | spilling 0.0048
+== B (gaB_rel) | projwfc JD 1 spilling 0.0047 | L1 gecti
+   Bi_tet #26: q 13.809 (dq +0.594) s 1.788 (ds +0.407) p 2.031 (dp +0.183) | Bi_tet-O < 2.6 A: 3 | BVS 2.95 (S 4.84)
+   Ga: q 12.227 (dq -0.005) BVS 2.53 | en buyuk dq: Bi_tet#26 +0.594, Bi#15 +0.042, Bi#19 +0.042 | toplam pozitif katyon dq 0.776, O toplam dq -6.696
+   L2: indirgenme Bi_tet'te yerel
+== A (gaA_rel) | projwfc JD 1 spilling 0.0047 | L1 gecti
+   Bi_tet #26: q 13.749 (dq +0.533) s 1.894 (ds +0.514) p 1.861 (dp +0.013) | Bi_tet-O < 2.6 A: 3 | BVS 2.72 (S 4.84)
+   Ga: q 12.230 (dq -0.001) BVS 2.60 | en buyuk dq: Bi_tet#26 +0.533, Bi#5 +0.038, Bi#9 +0.038 | toplam pozitif katyon dq 0.759, O toplam dq -6.677
+   L2: indirgenme Bi_tet'te yerel
+== C (b3_C_s1) | projwfc JD 1 spilling 0.0047 | L1 gecti
+   Bi_tet #26: q 13.719 (dq +0.503) s 1.930 (ds +0.549) p 1.794 (dp -0.054) | Bi_tet-O < 2.6 A: 4 | BVS 2.59 (S 4.84)
+   Ga: q 12.215 (dq -0.016) BVS 2.59 | en buyuk dq: Bi_tet#26 +0.503, Bi#23 +0.033, Bi#14 +0.027 | toplam pozitif katyon dq 0.731, O toplam dq -6.647
+   L2: indirgenme Bi_tet'te yerel
+== D1 (f5_D1) | projwfc JD 1 spilling 0.0047 | L1 gecti
+   Bi_tet #26: q 13.732 (dq +0.517) s 1.939 (ds +0.558) p 1.800 (dp -0.049) | Bi_tet-O < 2.6 A: 4 | BVS 2.55 (S 4.84)
+   Ga: q 12.211 (dq -0.020) BVS 2.61 | en buyuk dq: Bi_tet#26 +0.517, Bi#7 +0.029, Bi#3 +0.029 | toplam pozitif katyon dq 0.736, O toplam dq -6.658
+   L2: indirgenme Bi_tet'te yerel
+== D2 (f5_D2) | projwfc JD 1 spilling 0.0047 | L1 gecti
+   Bi_tet #26: q 13.745 (dq +0.529) s 1.929 (ds +0.549) p 1.822 (dp -0.026) | Bi_tet-O < 2.6 A: 4 | BVS 2.66 (S 4.84)
+   Ga: q 12.217 (dq -0.014) BVS 2.53 | en buyuk dq: Bi_tet#26 +0.529, Bi#14 +0.026, Bi#18 +0.026 | toplam pozitif katyon dq 0.748, O toplam dq -6.672
+   L2: indirgenme Bi_tet'te yerel
+== 2A (ga2A_rel) | projwfc JD 1 spilling 0.0047 | L1 gecti
+   Ga #1: q 12.224 s 0.821 p 1.420 BVS 2.62
+   Ga #26: q 12.223 s 0.820 p 1.417 BVS 2.55
+== 2C (b3_2C_s2) | projwfc JD 1 spilling 0.0047 | L1 gecti
+   Ga #1: q 12.222 s 0.817 p 1.419 BVS 2.58
+   Ga #26: q 12.202 s 0.809 p 1.408 BVS 2.61

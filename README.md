@@ -43,7 +43,7 @@ Author: Nejdet Paran, Department of Physics, Faculty of Science, Erciyes Univers
 | D1, D2, C′ (Results) | `calc/03_site_f5`, `data/ga_f5_oku.log`, `data/ga_f5b_tani.log`, `data/ga_f5b_oku.log` | `scripts/ga_f5.py oku`, `scripts/ga_f5b.py tani`/`oku` |
 | Table 3 (neutron model) | `calc/03_site` (`gaB_rel`), `data/ga_f2_oku.log`, `data/ga_v3_turet.log` (deviations) | `scripts/ga_f2.py oku`, `scripts/ga_v3_turet.py` |
 | Table 4 (relaxations, site and formation energies) | `data/ga_b3_oku.log` (unbiased C starts), `data/ga_f2_oku.log`, `data/ga_f2a_oku.log`, `data/ga_f5b_oku.log`, `data/ga_tablolar.txt` (T1, T2), `data/ga_ref_oku.log`, `data/ga_f5_oku.log`, `data/ga_v3_turet.log` (Bi/Bi₂O₃ limit, O₂ correction, synthesis Δμ_O) | `scripts/ga_tablo.py`, `scripts/ga_ref.py oku`, `scripts/ga_f5.py oku`, `scripts/ga_v3_turet.py` |
-| Table 5 (Löwdin, BVS) | `data/ga_b5_oku.log` | `scripts/ga_b5.py oku` |
+| Table 5 (Löwdin, BVS) | `data/ga_b5_oku.log` (TRUBA run, R₀(Bi–O) = 2.094 Å), `data/ga_b5_oku_R0.log` (same analysis with R₀(Bi–O) = 2.09 Å of Brese & O'Keeffe 1991, used in the manuscript) | `scripts/ga_b5.py oku` |
 | Table 6 (Bi₂₄Ga₂O₃₉) | `data/ga_b2_oku.log`, `data/ga_b3_oku.log`, `data/ga_f2c_oku.log`, `data/ga_tablolar.txt` (T3), `data/ga_f5c_oku.log`, `data/ga_f5c_ga.log` | `scripts/ga_f2c.py oku`, `scripts/ga_f5c.py oku`, `scripts/ga_f5c_ga.py` |
 | Table 7 (Bi₂₄GaInO₃₉) | `calc/10_review_B1_B4_B6/b4_b6.tar.gz`, `data/ga_b6_oku.log` | `scripts/ga_b6.py oku`; split classification of C_In with `scripts/ga_b3.py` (`sinif`) |
 | Table 8 (gaps, Δ_SOC) | `data/ga_elek_oku.log`, `data/ga_hse_oku.log`, `data/ga_tablolar.txt` (T4), `data/ga_b4_oku.log` | `scripts/ga_elek.py oku`, `scripts/ga_hse.py oku`, `scripts/ga_b4.py oku` |

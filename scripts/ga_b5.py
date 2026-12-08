@@ -7,7 +7,7 @@
 #  L1 scf ve projwfc JOB DONE; spilling <= 0.03.
 #  L2 (Bi25GaO39, S'e gore) dq = q(konf) - q(S) her katyon icin (en yakin ayni-element eslemesi). 'indirgenme Bi_tet'te yerel' <=>
 #     dq(Bi_tet) tum katyonlar arasinda en buyuk VE toplam pozitif katyon dq'sunun >= %50'si. Degilse 'yayilmis' yazilir.
-#  L3 BVS (R0 Bi(III)-O 2.094, Ga(III)-O 1.730 A, b 0.37, kesme 3.5 A; [lit] Brese & O'Keeffe, Acta Cryst. B47 (1991) 192 - metinden
+#  L3 BVS (R0 Bi(III)-O 2.09 [ilk TRUBA kosusu 2.094], Ga(III)-O 1.730 A, b 0.37, kesme 3.5 A; [lit] Brese & O'Keeffe, Acta Cryst. B47 (1991) 192 - metinden
 #     once kaynakta teyit): Bi_tet ve Ga icin raporlanir; yorum yalniz karsilastirmali (konfigurasyonlar arasi), mutlak degerlik iddiasi yok.
 import sys, os, re, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -18,7 +18,7 @@ B, RY = g.B, 13.605693
 E5 = B + '/05_elek'; A0 = ge.A0
 ADAY = {'A': ['gaA_rel'], 'C': ['gaC_rel', 'b3_C_s1', 'b3_C_s2'], 'D1': ['f5_D1'], 'D2': ['f5_D2'],
         '2A': ['ga2A_rel'], '2C': ['ga2C_rel', 'b3_2C_s1', 'b3_2C_s2']}
-R0 = {'Bi': 2.094, 'Ga': 1.730}
+R0 = {'Bi': 2.09, 'Ga': 1.730}                    # Brese & O'Keeffe 1991 Tablo 1 (O): Bi(III) 2.09, Ga(III) 1.730 (PDF ile teyit 08.12.2026; ilk surum 2.094 = Brown & Altermatt degeri)
 
 def kaynak(k):                                    # en dusuk enerjili yakinsamis aday
     R = [(g.oku1('%s/03_site/%s/run.out' % (B, d)), d) for d in ADAY[k]]
