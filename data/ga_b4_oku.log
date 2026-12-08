@@ -1,0 +1,5 @@
+S: PAW k2 gap SR 0.930 | FR+SOC 1.001 | D_SOC +0.071 eV | K20 gecti | 22m58.39s
+   duzeltilmis: PBE k4 0.871 -> 0.942 | HSE06 2.040 -> 2.111 eV
+B: PAW k2 gap SR 2.239 | FR+SOC 2.019 | D_SOC -0.220 eV | K20 gecti | 19m48.40s
+   duzeltilmis: PBE k4 2.210 -> 1.990 | HSE06 3.201 -> 2.981 eV
+K21 HSE06+SOC: B - S = 0.870 eV | deney araligina uzaklik B 0.00, S 0.57 eV -> model ayrimi ZAYIF
