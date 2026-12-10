@@ -112,7 +112,7 @@ def isin(d, X, X0, S):
         if os.path.exists(f): E[q] = kup(f)
     out = []
     for o in S['B']:
-        u = g2.fark(X0[o][1], xb); l = g2.boy(u, A); u = [c / l * 1.0 / A for c in u]      # 1 A boyunda kesirli birim vektor
+        u = g2.fark(X0[o][1], xb); l = g2.boy(u, A); u = [c / l for c in u]      # 1 A boyunda kesirli birim vektor (duzeltme 10.12: fazladan /A kaldirildi)
         dO = min(g5.d(y, X0[o][1]) for e, y in X if e == 'O')
         row = {'O': o, 'dO': dO}
         for q, (n, v) in E.items():
