@@ -1,0 +1,23 @@
+elf_B: HO-LU 2.210 eV (K29 yalitkan) | O#62 (O 0.10 A): ELF 0.758 @1.30, ILDOS 0.0077 @1.30 | O#63 (O 3.19 A): ELF 0.764 @1.30, ILDOS 0.0046 @1.10 | O#64 (O 0.10 A): ELF 0.758 @1.30, ILDOS 0.0077 @1.30 | O#65 (O 0.10 A): ELF 0.758 @1.30, ILDOS 0.0077 @1.30 | lob farki 0.007 -> yonlu lob yok
+elf_A: HO-LU 2.068 eV (K29 yalitkan) | O#62 (O 0.29 A): ELF 0.738 @0.70, ILDOS 0.0072 @1.30 | O#63 (O 0.74 A): ELF 0.752 @0.70, ILDOS 0.0119 @0.60 | O#64 (O 0.29 A): ELF 0.738 @0.70, ILDOS 0.0072 @1.30 | O#65 (O 0.29 A): ELF 0.738 @0.70, ILDOS 0.0072 @1.30 | lob farki 0.014 -> yonlu lob yok
+elf_C: HO-LU 2.087 eV (K29 yalitkan) | O#62 (O 0.32 A): ELF 0.746 @0.70, ILDOS 0.0049 @0.60 | O#63 (O 0.47 A): ELF 0.747 @0.70, ILDOS 0.0104 @0.60 | O#64 (O 0.24 A): ELF 0.745 @0.70, ILDOS 0.0058 @1.30 | O#65 (O 0.30 A): ELF 0.738 @0.70, ILDOS 0.0052 @1.30 | lob farki 0.002 -> yonlu lob yok
+elf_D1: HO-LU 1.961 eV (K29 yalitkan) | O#62 (O 0.25 A): ELF 0.741 @0.70, ILDOS 0.0059 @0.60 | O#63 (O 0.30 A): ELF 0.744 @0.70, ILDOS 0.0057 @0.60 | O#64 (O 0.25 A): ELF 0.741 @0.70, ILDOS 0.0058 @0.60 | O#65 (O 0.25 A): ELF 0.741 @0.70, ILDOS 0.0058 @0.60 | lob farki 0.003 -> yonlu lob yok
+cohp_S: Bi_tet #26 - O ICOHP (eV, bag toplami): 5d -0.326, 6p -16.388, 6s -5.298, top -22.019
+cohp_B: Bi_tet #26 - O ICOHP (eV, bag toplami): 5d -0.199, 6p -11.531, 6s -1.387, top -13.142
+cohp_A: Bi_tet #26 - O ICOHP (eV, bag toplami): 5d -0.146, 6p -11.057, 6s -0.532, top -11.746
+cohp_C: Bi_tet #26 - O ICOHP (eV, bag toplami): 5d -0.117, 6p -10.494, 6s -0.202, top -10.815
+k3_B: E -4775.01328612 Ry (k2 -4775.01184329) | F 0.00135
+k3_A: E -4774.95866616 Ry (k2 -4774.95718634) | F 0.00137
+k3_C: E -4774.95225246 Ry (k2 -4774.95097191) | F 0.00137
+k3_2A: E -4770.51824660 Ry (k2 -4770.51694857) | F 0.00132
+k3_2C: E -4770.51719761 Ry (k2 -4770.51617863) | F 0.00120
+sp_B: m_tot 0.000 muB | E(sp) - E(ns) +0.0007 eV -> K32 kapali kabuk
+sp_A: m_tot 0.000 muB | E(sp) - E(ns) +0.0007 eV -> K32 kapali kabuk
+sp_C: m_tot -0.000 muB | E(sp) - E(ns) +0.0007 eV -> K32 kapali kabuk
+K30 SOC A-B: dE(FR) +0.8550 | dE(SR PAW) +0.7799 | dE_SOC +0.0751 eV -> etkilenmez
+K30 SOC C-B: dE(FR) +0.9582 | dE(SR PAW) +0.8912 | dE_SOC +0.0670 eV -> etkilenmez
+K30 SOC 2C-2A: dE(FR) +0.0057 | dE(SR PAW) +0.0403 | dE_SOC -0.0346 eV -> ETKILENIR (SOC duzeltmeli deger kullanilir)
+K31 k3 A-B: k3 +0.7431 | k2 +0.7436 | fark -0.0005 eV -> yakinsak
+K31 k3 C-B: k3 +0.8304 | k2 +0.8282 | fark +0.0022 eV -> yakinsak
+K31 k3 2C-2A: k3 +0.0143 | k2 +0.0105 | fark +0.0038 eV -> yakinsak
+# ELF satirlari duzeltilmis betikle (f293177) yeniden okundu (99_analiz/ga_b8_elf.log); terminalden aktarildi

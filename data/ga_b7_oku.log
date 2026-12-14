@@ -1,0 +1,14 @@
+b7_La_B: JD 1 bfgs 1 adim 89 F 0.00044 P -1.20 kbar | E -4703.33558629 Ry | La [111] +0.319 A, La-O < 2.8: 6 (2.291 2.291 2.291 2.672 2.672) | Ga [111] +0.003 A | bolunmus | bos site #63 B (d 2.74 A) | ikinci #59 D2 (d 0.58 A) | 9h55m
+b7_La_A: JD 1 bfgs 1 adim 157 F 0.00048 P +4.47 kbar | E -4703.35067369 Ry | La [111] -0.031 A, La-O < 2.8: 5 (2.343 2.343 2.343 2.372 2.750) | Ga [111] -0.902 A | bolunmus | bos site #26 A (d 2.98 A) | ikinci #55 D1 (d 0.61 A) | 17h6m
+b7_La_C: JD 1 bfgs 1 adim 91 F 0.00044 P +0.85 kbar | E -4703.36638150 Ry | La [111] -0.080 A, La-O < 2.8: 7 (2.334 2.384 2.384 2.385 2.741) | Ga [111] -0.076 A | bolunmus | bos site #57 D1 (d 2.04 A) | ikinci #30 C (d 0.82 A) | 9h50m
+b7_Sb_B: JD 1 bfgs 1 adim 44 F 0.00046 P -5.45 kbar | E -4783.01624436 Ry | Sb [111] +0.243 A, Sb-O < 2.8: 3 (1.979 1.979 1.980 3.322 3.323) | Ga [111] -0.011 A | bosluk B | bos site #63 B (d 3.19 A) | ikinci #58 D2 (d 0.19 A) | 4h45m
+b7_Sb_A: JD 1 bfgs 1 adim 59 F 0.00056 P +1.81 kbar | E -4782.86042094 Ry | Sb [111] +0.010 A, Sb-O < 2.8: 4 (1.903 1.905 1.905 1.905 3.366) | Ga [111] +0.172 A | bosluk A | bos site #26 A (d 3.21 A) | ikinci #58 D2 (d 0.20 A) | 6h28m
+b7_Sb_C: JD 1 bfgs 1 adim 159 F 0.00058 P +2.33 kbar | E -4782.91153144 Ry | Sb [111] -0.122 A, Sb-O < 2.8: 3 (2.008 2.010 2.018 3.012 3.199) | Ga [111] -0.040 A | bolunmus | bos site #57 D1 (d 2.36 A) | ikinci #63 B (d 0.86 A) | 17h18m
+b7_In_Bu: JD 1 bfgs 1 adim 76 F 0.00046 P -1.15 kbar | E -4746.28905639 Ry | In [111] -0.653 A, In-O < 2.8: 4 (2.050 2.050 2.050 2.189 3.716) | Ga [111] -0.014 A | bosluk B | bos site #63 B (d 3.07 A) | ikinci #58 D2 (d 0.49 A) | 8h18m
+b7_Bc: JD 1 bfgs 1 adim 96 F 0.00053 P -4.25 kbar | E -4775.01193562 Ry | Bi [111] +0.000 A, Bi-O < 2.8: 3 (2.119 2.119 2.119 3.158 3.158) | Ga [111] -0.327 A | bosluk B | bos site #63 B (d 3.02 A) | ikinci #58 D2 (d 0.47 A) | 5h15m
+K23 La: dE(A-B) -0.2053 | dE(C-B) -0.4190 eV | D' = -0.419 (KACAR) | D = -0.419 (KACAR)
+K23 Sb: dE(A-B) +2.1201 | dE(C-B) +1.4247 eV | D' = +1.425 (SECER) | D = +1.425 (SECER)
+K24 karar: YALIN CIFT KURALI (Sb secer: True, La secer: False)
+K25 In: E(Bu) - E(b6_B) = +0.0001 eV -> b6_B gecerli | D_In = -0.290 (KACAR) | D'_In = -0.269 (KACAR)
+K26 Bc: E(Bi_tet merkezde) - E(B) = -0.0013 eV -> B merkezde de A altinda
+# NOT: b7_Bc tasarim hatasi (yalniz Bi sabit -> kristal otelendi, Ga -0.327 A); gecerli test b7_Bc2 (ga_b7_ek.log)

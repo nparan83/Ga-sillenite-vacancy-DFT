@@ -1,0 +1,13 @@
+# Terminal ciktisindan aktarildi (10-14.12.2026); asillari B7/B8 paketiyle degistirilecek
+b7_Bc2 (Bi_tet merkezde + Ga sabit): JD 1 bfgs 1 adim 82 | E(Bc2)-E(B) +0.0751 eV | E(A)-E(B) +0.7436 eV
+Bi [111] +0.000 A, Bi-O < 2.8: 3 (2.111 2.111 2.111 3.203 3.203) | Ga [111] -0.025 A
+b7_Sb_A2 (gaA_rel, Ga ters, Bi_tet -> Sb): JD 1 bfgs 1 adim 50 | E(A2)-E(B) +1.1222 eV | E(A)-E(B) +2.1201 eV
+Sb [111] -0.025 A, Sb-O < 2.8: 3 (2.000 2.000 2.000 3.221 3.221) | Ga [111] -0.707 A
+# PAW Lowdin (Sb.pbe-n, 5 e), pw_SbB/A/C:
+Sb_B: HO-LU 2.294 eV | Sb #26: q 3.795
+Sb_A: HO-LU 1.013 eV | Sb #26: q 3.055
+Sb_C: HO-LU 1.850 eV | Sb #26: q 3.774
+A - B en buyuk artis: #1 +0.603, #13 +0.069, #9 +0.069, #5 +0.069 | en buyuk azalis: #19 -0.043, #15 -0.043, #26 -0.740
+C - B en buyuk artis: #12 +0.045, #59 +0.025, #4 +0.023, #57 +0.023 | en buyuk azalis: #47 -0.024, #19 -0.034, #15 -0.037
+# NC sabit dolum (lw_Sb*): HO/LU eV  B 9.0722/11.3399  A 10.3673/11.3625  C 9.4405/11.2699
+# ICOHPLIST (Bi26-O, eV): S 4x(2.03026, -5.505) | B 3x(2.11816, -4.381) | A 3x(2.18735, -3.639) + (2.68052, -0.828) | C (2.28068,-2.837) (2.44629,-1.642) (2.24390,-3.134) (2.23290,-3.202)
