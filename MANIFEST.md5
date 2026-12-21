@@ -1,8 +1,8 @@
 36c18962f87c454ada10b129871d81f1  ./.gitignore
-53b86c2c302cecd628a0dda14288ad22  ./.zenodo.json
-bafa673f794b181a336bc10ddb1b1450  ./CITATION.cff
+8ffd4c76c3f2c813a2e4eacabb862a11  ./.zenodo.json
+51cd105461353849e3882b547c5a4ff4  ./CITATION.cff
 13573dd681f69656540c0650149266a4  ./LICENSE
-ce2c3f362e306b7413954994b27c2724  ./README.md
+b59b77d11a4a223d02d8fc0e60a7ffeb  ./README.md
 581ddcecbc2435349af9a53933ddbdef  ./calc/01_yakinsama.tar.gz
 391d9808c50c912763642c409003d1c1  ./calc/02_O40.tar.gz
 980e0cf6246a228903aa9e628b14c014  ./calc/03_site.tar.gz.part_00
@@ -46,6 +46,8 @@ a38df5c71bb116b701781b8910457e4d  ./data/ga_b7_ek.log
 06d9161d1273042898382f3de9c640ad  ./data/ga_b7_oku.log
 a4f60b56adeeb0143fb4ab64952856e9  ./data/ga_b8_oku.log
 88c3df70ea6acd5164de7ff3b5feac18  ./data/ga_elek_oku.log
+6fdc25147cd8de32a07ba1400a92187c  ./data/ga_elf_fe.log
+d27b6713a746a13ac201c5a74a1f53e8  ./data/ga_elf_fe_profil.dat
 05df3c419811f5b3a1caab28f35a1a90  ./data/ga_f1_oku.log
 2653d44f6332796aac11d49661a5bfe9  ./data/ga_f2_oku.log
 680597111e98c2dba24a57a598f1c8c6  ./data/ga_f2a_oku.log
@@ -78,6 +80,7 @@ c2018babc5313b582890c88139df82eb  ./scripts/ga_b5.py
 8e582a1468bdd6867a82daec52fd9211  ./scripts/ga_b7.py
 ac4a76c3b7d7ce1a93f605815bfdb950  ./scripts/ga_b8.py
 4a60267748d9c4c6be90f323ddc2028b  ./scripts/ga_elek.py
+348f7c8dfa1a2cf90af8d6080efbcf12  ./scripts/ga_elf_fe.py
 59b86ec5357f36def85d926dccfd7e52  ./scripts/ga_f1.py
 477b0ece16543b9cc7dfa79f2689069d  ./scripts/ga_f2.py
 8005ffd94e2213d1f69ce2dee171f7d0  ./scripts/ga_f2a.py
