@@ -1,7 +1,7 @@
 {
-  "title": "Data and scripts for: Oxygen-vacancy site selectivity in gallium sillenite (Bi25GaO39, Bi24Ga2O39) from first principles",
+  "title": "Data and scripts for: Oxygen vacancies in gallium sillenite follow the lone pair of the tetrahedral cation, not its size",
   "upload_type": "dataset",
-  "description": "Quantum ESPRESSO inputs and outputs, derived data files, relaxed structures and analysis/plotting scripts for a first-principles (PBE, HSE06) study of oxygen-vacancy site selectivity in gallium sillenite Bi25GaO39, the counterfactual composition Bi24Ga2O39, the Bi5+-ordered model Bi25GaO40 and the reference sillenite Bi12SiO20 (equations of state). The README maps every table and figure of the associated article to the data files and scripts that produce it.",
+  "description": "Quantum ESPRESSO inputs and outputs, LOBSTER and post-processing outputs, derived data files, relaxed structures (extended XYZ) and analysis/plotting scripts for a first-principles (PBE, HSE06, spin-orbit coupling) study of the oxygen-vacancy site preference in gallium sillenite Bi25GaO39, the fully gallium-substituted composition Bi24Ga2O39, the Bi5+-ordered model Bi25GaO40, and the isovalent substitution series Bi24GaMO39 (M = Sb, In, La) used to separate the size of the tetrahedral cation from its ns2 lone pair. The acceptance criteria fixed before each set of calculations are written at the top of the analysis scripts. The README maps every table and figure of the associated article (submitted to Inorganic Chemistry) to the data files and scripts that produce it.",
   "creators": [
     {
       "name": "Paran, Nejdet",
@@ -10,6 +10,16 @@
     }
   ],
   "license": "cc-by-4.0",
-  "keywords": ["sillenite", "Bi25GaO39", "Bi24Ga2O39", "oxygen vacancy", "density functional theory", "HSE06", "equation of state", "Quantum ESPRESSO"],
-  "access_right": "open"
+  "keywords": [
+    "sillenite",
+    "Bi25GaO39",
+    "Bi24Ga2O39",
+    "oxygen vacancy",
+    "stereochemically active lone pair",
+    "density functional theory",
+    "COHP",
+    "Quantum ESPRESSO"
+  ],
+  "access_right": "open",
+  "version": "1.0.0"
 }
