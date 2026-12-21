@@ -2,7 +2,7 @@
 53b86c2c302cecd628a0dda14288ad22  ./.zenodo.json
 bafa673f794b181a336bc10ddb1b1450  ./CITATION.cff
 13573dd681f69656540c0650149266a4  ./LICENSE
-f81b53234608ce9aa7c080307b76417d  ./README.md
+ce2c3f362e306b7413954994b27c2724  ./README.md
 581ddcecbc2435349af9a53933ddbdef  ./calc/01_yakinsama.tar.gz
 391d9808c50c912763642c409003d1c1  ./calc/02_O40.tar.gz
 980e0cf6246a228903aa9e628b14c014  ./calc/03_site.tar.gz.part_00
@@ -68,7 +68,7 @@ b5b3e4ed72d214feeea98d5122622d94  ./data/ga_hse_oku.log
 7b99ea2db24b04d8ec1fb0dbd1c5368a  ./data/ga_v3_turet.log
 2e90a4d4893ec96c49fcad1a90d02939  ./data/pdos_gaB.dat
 7103be42b12d5e369d51ee5869994975  ./data/pdos_gaS.dat
-58dd0654319fc7fb9fb15f2c7fc0f3ea  ./figures/SilenitB_figures.ipynb
+ce648ab4fc62b6ee2a9efd2ef895cf4d  ./figures/SilenitB_figures.ipynb
 4a703226e8cc4400f480087288f3ce85  ./scripts/ga_b1.py
 c3eb1e8347249310f8063a9620acffd4  ./scripts/ga_b2.py
 e229cc9cf99702a3ac898ca0a0b3a3aa  ./scripts/ga_b3.py
