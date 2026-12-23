@@ -6,7 +6,7 @@ Data and scripts for the article
 
 > N. Paran, *Oxygen vacancies in gallium sillenite follow the lone pair of the tetrahedral cation, not its size* (submitted to *Inorganic Chemistry*, December 2026).
 
-**Status:** release v1.0.1 is the version cited in the submitted article, through the all-versions DOI [10.5281/zenodo.25488021](https://doi.org/10.5281/zenodo.25488021). v1.0.0 (DOI [10.5281/zenodo.25488022](https://doi.org/10.5281/zenodo.25488022)) lacks only the radial ELF analysis added in v1.0.1 (`scripts/ga_elf_fe.py`, `data/ga_elf_fe.log`, `data/ga_elf_fe_profil.dat`). It contains every calculation of the article, including the cation-substitution series (La, Sb, In), the bonding analysis (COHP, ELF, Löwdin) and the robustness tests (spin–orbit coupling, k-point mesh, spin polarization).
+**Status:** release v1.0.1 (DOI [10.5281/zenodo.25555024](https://doi.org/10.5281/zenodo.25555024)) is the version cited in the submitted article, through the all-versions DOI [10.5281/zenodo.25488021](https://doi.org/10.5281/zenodo.25488021). v1.0.0 (DOI [10.5281/zenodo.25488022](https://doi.org/10.5281/zenodo.25488022)) lacks only the radial ELF analysis added in v1.0.1 (`scripts/ga_elf_fe.py`, `data/ga_elf_fe.log`, `data/ga_elf_fe_profil.dat`). It contains every calculation of the article, including the cation-substitution series (La, Sb, In), the bonding analysis (COHP, ELF, Löwdin) and the robustness tests (spin–orbit coupling, k-point mesh, spin polarization).
 
 Author: Nejdet Paran, Department of Physics, Faculty of Science, Erciyes University, 38039 Kayseri, Türkiye · ORCID [0000-0003-0317-0438](https://orcid.org/0000-0003-0317-0438)
 
